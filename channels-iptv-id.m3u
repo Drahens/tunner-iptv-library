@@ -1,55 +1,55 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="RCTI.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/RCTI_logo_2015.png" group-title="Nasional",RCTI HD
+#EXTINF:-1 tvg-id="RCTI.id@HD" tvg-logo="https://i.imgur.com/iLFx8ia.png" group-title="Nasional",RCTI HD
 http://202.150.172.59/RCTIHD/index.m3u8
-#EXTINF:-1 tvg-id="GTV.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/GTV_Indonesia_2018.svg" group-title="Nasional",GTV HD
+#EXTINF:-1 tvg-id="GTV.id@HD" tvg-logo="https://i.imgur.com/jjuKnYs.png" group-title="Nasional",GTV HD
 http://202.150.172.59/GTVHD/index.m3u8
-#EXTINF:-1 tvg-id="SCTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/SCTV_Logo_2015.svg" group-title="Nasional",SCTV
+#EXTINF:-1 tvg-id="SCTV.id@SD" tvg-logo="https://i.imgur.com/EMmOvnQ.png" group-title="Nasional",SCTV
 http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Indosiar.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/Indosiar_2014.svg" group-title="Nasional",Indosiar HD
+#EXTINF:-1 tvg-id="Indosiar.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Indosiar_2015.svg/960px-Indosiar_2015.svg.png" group-title="Nasional",Indosiar HD
 http://202.150.172.59/Indosiar/index.m3u8
-#EXTINF:-1 tvg-id="Moji.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Moji_logo_2022.svg" group-title="Hiburan",Moji
+#EXTINF:-1 tvg-id="Moji.id@SD" tvg-logo="https://i.imgur.com/mM9zapJ.png" group-title="Hiburan",Moji
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
-#EXTINF:-1 tvg-id="Trans7.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/Trans7_2013.svg" group-title="Nasional",Trans7 HD
+#EXTINF:-1 tvg-id="Trans7.id@HD" tvg-logo="https://i.imgur.com/fAbGImS.png" group-title="Nasional",Trans7 HD
 https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="tvOne.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/29/TvOne_logo_2016.svg" group-title="Berita",tvOne
-https://op-group1-swiftservehd-1.dens.tv/h/h40/index.m3u8
-#EXTINF:-1 tvg-id="ANTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2e/Antv_logo.svg" group-title="Nasional",ANTV
+#EXTINF:-1 tvg-id="tvOne.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png" group-title="Berita",tvOne
+https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
+#EXTINF:-1 tvg-id="ANTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Antv_logo.svg/960px-Antv_logo.svg.png" group-title="Nasional",ANTV
 http://103.58.160.157:8278/720-ANTV/playlist.m3u8
-#EXTINF:-1 tvg-id="VTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_VTV_Indonesia.png" group-title="Hiburan",VTV
+#EXTINF:-1 tvg-id="VTV.id@SD" tvg-logo="https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png" group-title="Hiburan",VTV
 https://flv.intechmedia.net/live/ch107.m3u8
-#EXTINF:-1 tvg-id="MDTV.id@SD" group-title="Nasional",MDTV (NET.)
+#EXTINF:-1 tvg-id="MDTV.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/MDTV_logo.svg/960px-MDTV_logo.svg.png" group-title="Nasional",MDTV (NET.)
 https://wahyu1ptv.pages.dev/MDTV-HD.m3u8
-#EXTINF:-1 tvg-id="BTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/BTV_logo_2022.png" group-title="Nasional",BTV
+#EXTINF:-1 tvg-id="BTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" group-title="Nasional",BTV
 https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
-#EXTINF:-1 tvg-id="TVRINasional.id@SD" group-title="Nasional",TVRI Nasional
+#EXTINF:-1 tvg-id="TVRINasional.id@SD" tvg-logo="" group-title="Nasional",TVRI Nasional
 http://ott.tvri.co.id/Content/HLS/Live/Channel(TVRINasional)/index.m3u8
-#EXTINF:-1 tvg-id="TVRIWorld.id@SD" group-title="Internasional",TVRI World
+#EXTINF:-1 tvg-id="TVRIWorld.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" group-title="Internasional",TVRI World
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
-#EXTINF:-1 tvg-id="TVRISport.id@SD" group-title="Olahraga",TVRI Sport
+#EXTINF:-1 tvg-id="TVRISport.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" group-title="Olahraga",TVRI Sport
 http://ott.tvri.co.id/Content/HLS/Live/Channel(TVRI4)/index.m3u8
-#EXTINF:-1 tvg-id="TransTV.id@SD" group-title="Nasional",Trans TV
+#EXTINF:-1 tvg-id="TransTV.id@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png" group-title="Nasional",Trans TV
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CNNIndonesia.id@SD" group-title="Berita",CNN Indonesia
-https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CNBCIndonesia.id@SD" group-title="Bisnis & Berita",CNBC Indonesia
+#EXTINF:-1 tvg-id="CNNIndonesia.id@SD" tvg-logo="https://i.imgur.com/l0JyOrm.png" group-title="Berita",CNN Indonesia
+https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8
+#EXTINF:-1 tvg-id="CNBCIndonesia.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png" group-title="Bisnis & Berita",CNBC Indonesia
 https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8
-#EXTINF:-1 tvg-id="MetroTV.id@SD" group-title="Berita",Metro TV
+#EXTINF:-1 tvg-id="MetroTV.id@SD" tvg-logo="https://i.imgur.com/QnU70NI.png" group-title="Berita",Metro TV
 https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="MagnaChannel.id@SD" group-title="Hiburan",Magna Channel
-https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="BNChannel.id@SD" group-title="Bisnis & Berita",BN Channel
+#EXTINF:-1 tvg-id="MagnaChannel.id@SD" tvg-logo="https://i.imgur.com/tfJo0SO.png" group-title="Hiburan",Magna Channel
+http://202.150.172.59/MagnaChannel/index.m3u8
+#EXTINF:-1 tvg-id="BNChannel.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png" group-title="Bisnis & Berita",BN Channel
 https://flv.intechmedia.net/live/ch112.m3u8
-#EXTINF:-1 tvg-id="NusantaraTV.id@SD" group-title="Nasional",Nusantara TV (NTV)
+#EXTINF:-1 tvg-id="NusantaraTV.id@SD" tvg-logo="https://i.imgur.com/viun5hj.png" group-title="Nasional",Nusantara TV (NTV)
 https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
-#EXTINF:-1 tvg-id="GarudaTV.id@SD" group-title="Nasional",Garuda TV
-https://etv-cdn.kdb.co.id/GarudaTV-Stream/index.m3u8
-#EXTINF:-1 tvg-id="MNCTV.id@SD" group-title="Nasional",MNCTV
+#EXTINF:-1 tvg-id="GarudaTV.id@SD" tvg-logo="https://i.imgur.com/sXsAcZ3.png" group-title="Nasional",Garuda TV
+https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
+#EXTINF:-1 tvg-id="MNCTV.id@SD" tvg-logo="" group-title="Nasional",MNCTV
 https://allcutv.rctiplus.id/mnctv2023.m3u8
-#EXTINF:-1 tvg-id="iNews.id@SD" group-title="Berita",iNews
+#EXTINF:-1 tvg-id="iNews.id@SD" tvg-logo="" group-title="Berita",iNews
 https://cdn.inews.id/live/inews.m3u8
-#EXTINF:-1 tvg-id="MentariTV.id@SD" group-title="Nasional",Mentari TV
+#EXTINF:-1 tvg-id="MentariTV.id@SD" tvg-logo="" group-title="Nasional",Mentari TV
 https://cdn08jtedge.indihometv.com/dassdvr/134/mentaritv/manifest.mpd
-#EXTINF:-1 tvg-id="KompasTV.id@SD" group-title="Berita",Kompas TV
-https://kompastvstream.akamaized.net/live/kompastv/live1/kompastv.m3u8
-#EXTINF:-1 tvg-id="RTV.id@SD" group-title="Nasional",RTV
+#EXTINF:-1 tvg-id="KompasTV.id@SD" tvg-logo="https://i.imgur.com/bD6UHeZ.png" group-title="Berita",Kompas TV
+https://op-group1-swiftservehd-1.dens.tv/h/h234/index.m3u8
+#EXTINF:-1 tvg-id="RTV.id@SD" tvg-logo="" group-title="Nasional",RTV
 https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8

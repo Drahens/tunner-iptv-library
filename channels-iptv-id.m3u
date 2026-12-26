@@ -21,7 +21,7 @@ https://flv.intechmedia.net/live/ch107.m3u8
 https://wahyu1ptv.pages.dev/MDTV-HD.m3u8
 #EXTINF:-1 tvg-id="BTV.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" group-title="Nasional",BTV
 https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
-#EXTINF:-1 tvg-id="TVRINasional.id@SD" tvg-logo="" group-title="Nasional",TVRI Nasional
+#EXTINF:-1 tvg-id="TVRINasional.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" group-title="Nasional",TVRI Nasional
 http://ott.tvri.co.id/Content/HLS/Live/Channel(TVRINasional)/index.m3u8
 #EXTINF:-1 tvg-id="TVRIWorld.id@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png" group-title="Internasional",TVRI World
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
@@ -43,13 +43,13 @@ https://flv.intechmedia.net/live/ch112.m3u8
 https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="GarudaTV.id@SD" tvg-logo="https://i.imgur.com/sXsAcZ3.png" group-title="Nasional",Garuda TV
 https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
-#EXTINF:-1 tvg-id="MNCTV.id@SD" tvg-logo="" group-title="Nasional",MNCTV
+#EXTINF:-1 tvg-id="MNCTV.id@SD" tvg-logo="https://id.wikipedia.org/wiki/Berkas:Logo_MNC.svg" group-title="Nasional",MNCTV
 https://allcutv.rctiplus.id/mnctv2023.m3u8
-#EXTINF:-1 tvg-id="iNews.id@SD" tvg-logo="" group-title="Berita",iNews
+#EXTINF:-1 tvg-id="iNews.id@SD" tvg-logo="https://id.wikipedia.org/wiki/Berkas:INews.png" group-title="Berita",iNews
 https://cdn.inews.id/live/inews.m3u8
-#EXTINF:-1 tvg-id="MentariTV.id@SD" tvg-logo="" group-title="Nasional",Mentari TV
+#EXTINF:-1 tvg-id="MentariTV.id@SD" tvg-logo="https://id.wikipedia.org/wiki/Mentari_TV#/media/Berkas:Mentari_TV_Logo.svg" group-title="Nasional",Mentari TV
 https://cdn08jtedge.indihometv.com/dassdvr/134/mentaritv/manifest.mpd
 #EXTINF:-1 tvg-id="KompasTV.id@SD" tvg-logo="https://i.imgur.com/bD6UHeZ.png" group-title="Berita",Kompas TV
 https://op-group1-swiftservehd-1.dens.tv/h/h234/index.m3u8
-#EXTINF:-1 tvg-id="RTV.id@SD" tvg-logo="" group-title="Nasional",RTV
+#EXTINF:-1 tvg-id="RTV.id@SD" tvg-logo="https://id.wikipedia.org/wiki/Berkas:Rajawali_Televisi.svg" group-title="Nasional",RTV
 https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
